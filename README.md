@@ -25,3 +25,18 @@ Feel free to reach out via email: :point_right: mesum@worldoftech.company
 mesumbinshaukat/mesumbinshaukat is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 You can click the Preview link to take a look at your changes.
 --->
+
+---
+
+## Production Software Suites & Developer Tools
+
+Use code **LAUNCH20** for 20% off any paid suite at checkout.
+
+| Product | Stack | Live Demo / Preview | Get Source Code |
+| :--- | :--- | :--- | :--- |
+| **Bizentify Workforce, GPS Attendance, Payroll & Invoicing** | Laravel 12 + React Native | [Live Demo](https://bizentify-demo.vercel.app) (demo@bizentify.com / Demo@2026!) | [Gumroad ( - )](https://mesumdev.gumroad.com/l/bizentify) |
+| **OutreachOS: LinkedIn Scraper (MV3) + MERN Email Tracker** | Chrome MV3 + MERN | [Tracker UI](https://email-sender-three-sable.vercel.app) | [Gumroad ( - )](https://mesumdev.gumroad.com/l/outreach-os) |
+| **Codebase-Catchup Pro & AI Agent Skills Pack** | Cursor / Claude / Windsurf | - | [Gumroad ()](https://mesumdev.gumroad.com/l/ai-coding-skills) |
+| **React + Tailwind v4 Invoice Builder Starter** | React + Vite + Tailwind | - | [Free (+)](https://mesumdev.gumroad.com/l/free-invoice-builder) |
+
+Turnkey white-label setups & custom engineering: [World Of Tech](https://www.worldoftech.company) | [Portfolio](https://mesum.worldoftech.company)
