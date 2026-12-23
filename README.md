@@ -18,7 +18,7 @@ I specialize in **full-stack development** with an unwavering passion for naviga
 - [Symphony Learning Management Portal - .Net MVC](https://github.com/mesumbinshaukat/EProject-Management-Portal) :european_post_office:
 
 ## Get in Touch :envelope:
-Feel free to reach out via email: :point_right: mesum@worldoftech.company
+Feel free to reach out via email: :point_right: masumbinshaukat@gmail.com
 
 ![Profile Views](https://komarev.com/ghpvc/?username=mesumbinshaukat&label=PROFILE+VIEWS)
 <!---
@@ -34,9 +34,21 @@ Use code **LAUNCH20** for 20% off any paid suite at checkout.
 
 | Product | Stack | Live Demo / Preview | Get Source Code |
 | :--- | :--- | :--- | :--- |
-| **Bizentify Workforce, GPS Attendance, Payroll & Invoicing** | Laravel 12 + React Native | [Live Demo](https://bizentify-demo.vercel.app) (demo@bizentify.com / Demo@2026!) | [Gumroad ( - )](https://mesumdev.gumroad.com/l/bizentify) |
-| **OutreachOS: LinkedIn Scraper (MV3) + MERN Email Tracker** | Chrome MV3 + MERN | [Tracker UI](https://email-sender-three-sable.vercel.app) | [Gumroad ( - )](https://mesumdev.gumroad.com/l/outreach-os) |
-| **Codebase-Catchup Pro & AI Agent Skills Pack** | Cursor / Claude / Windsurf | - | [Gumroad ()](https://mesumdev.gumroad.com/l/ai-coding-skills) |
-| **React + Tailwind v4 Invoice Builder Starter** | React + Vite + Tailwind | - | [Free (+)](https://mesumdev.gumroad.com/l/free-invoice-builder) |
+| **Bizentify Workforce, GPS Attendance, Payroll & Invoicing** | Laravel 12 + React Native | [Live Demo](https://bizentify-demo.onrender.com) (`demo@bizentify.com` / `Demo@2026!`) | [Gumroad ($29 - $199)](https://mesumdev.gumroad.com/l/bizentify) |
+| **OutreachOS: LinkedIn Scraper (MV3) + MERN Email Tracker** | Chrome MV3 + MERN | - | [Gumroad ($39 - $79)](https://mesumdev.gumroad.com/l/outreach-os) |
+| **Codebase-Catchup Pro & AI Agent Skills Pack** | Cursor / Claude / Windsurf | - | [Gumroad ($19)](https://mesumdev.gumroad.com/l/ai-coding-skills) |
+| **B2B Tech & Agency Verified Leads Pack (CSV)** | Verified Agency Data | - | [Gumroad ($29)](https://mesumdev.gumroad.com/l/b2b-verified-leads-pack) |
+| **React + Tailwind v4 Invoice Builder Starter** | React + Vite + Tailwind | - | [Free ($0+)](https://mesumdev.gumroad.com/l/free-invoice-builder) |
 
-Turnkey white-label setups & custom engineering: [World Of Tech](https://www.worldoftech.company) | [Portfolio](https://mesum.worldoftech.company)
+## Live AI Agent Skills (Agensi.io) & Apify Actor
+
+| Skill / Actor | Price | Platform | Direct Link |
+| :--- | :--- | :--- | :--- |
+| **Codebase Catchup** | `$7.99` | Agensi.io | [View Skill](https://www.agensi.io/skills/codebase-catchup) |
+| **B2B Lead Enrichment Outreach** | `$9.99` | Agensi.io | [View Skill](https://www.agensi.io/skills/b2b-lead-enrichment-outreach) |
+| **Geo SEO Site Auditor** | `$9.99` | Agensi.io | [View Skill](https://www.agensi.io/skills/geo-seo-site-auditor) |
+| **Laravel Nextjs Speed Security Auditor** | `$7.99` | Agensi.io | [View Skill](https://www.agensi.io/skills/laravel-nextjs-speed-security-auditor) |
+| **Competitor Teardown Pricing Intel** | `$9.99` | Agensi.io | [View Skill](https://www.agensi.io/skills/competitor-teardown-pricing-intel) |
+| **B2B Agency & SaaS Contact Extractor** | `$0.50 / 1k results` | Apify Store | [Run Actor](https://apify.com/mesum.dev/b2b-contact-extractor) |
+
+Turnkey white-label setups & custom engineering: [Portfolio](https://mesum.worldoftech.company) | Email: `masumbinshaukat@gmail.com`
